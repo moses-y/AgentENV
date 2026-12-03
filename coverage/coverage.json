@@ -5,21 +5,21 @@
     "total": 0
   },
   "functions": {
-    "coverage": "78.64%",
-    "missed": 1537,
+    "coverage": "78.57%",
+    "missed": 1542,
     "total": 7195
   },
-  "generated_at": "2026-12-02T10:43:21Z",
+  "generated_at": "2026-12-03T13:48:44Z",
   "lines": {
-    "coverage": "81.15%",
-    "missed": 11457,
-    "total": 60769
+    "coverage": "81.12%",
+    "missed": 11474,
+    "total": 60775
   },
   "package": "workspace",
   "regions": {
-    "coverage": "77.68%",
-    "missed": 14185,
-    "total": 63547
+    "coverage": "77.65%",
+    "missed": 14207,
+    "total": 63556
   },
-  "run_url": "https://github.com/moses-y/AgentENV/actions/runs/46815500709"
+  "run_url": "https://github.com/moses-y/AgentENV/actions/runs/47052835934"
 }
